@@ -1,0 +1,771 @@
+{
+  "common": [
+    {
+      "ID": "C01",
+      "Cross-assembly theme": "Inclusive, quality education with the peripheries, including those inside our own schools",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "What the assemblies share": "All three tie the educational mission to inclusion and the poor, and all three insist the peripheries are not only far away: hidden hardship, struggling learners and mental-health or special needs exist inside existing schools.",
+      "MA source theme": "T06 Recognizing and Responding to Peripheries Within and Beyond Our Schools (all 10 group reports); also T07 service",
+      "MA extract (verbatim)": "“Those who are truly poor often don’t show up. Teachers need to look closely at their students’ lives, and we should also ask how well we know our staff and parents.” (T06, Group 01, Q2)",
+      "JA source theme": "T06 Inclusive, quality education with the peripheries. Transversal theme #1, 65 votes, from all 3 Super Maps",
+      "JA extract (verbatim)": "“Recognizing that the \"peripheries\" are not \"far\". There are \"peripheries\" within our own schools and existing mission areas” (SM2-T02-E012, Super Map 2, F8)",
+      "BA source theme": "T7 Holistic and inclusive education as a shared mission (16 of 18 groups); sub-themes 7.2, 7.3",
+      "BA extract (verbatim)": "“Teaching minds is easy, but touching hearts is difficult.” (T7, G05)",
+      "Differences in emphasis": "MA stresses noticing hidden need and service rooted in encounter. JA adds academic excellence, ethical AI, justice and peace, and youth mental health and special-needs competencies. BA sets inclusion explicitly against rankings and achievement, and adds immersion."
+    },
+    {
+      "ID": "C02",
+      "Cross-assembly theme": "Equal partnership and co-responsibility of Brothers and lay partners",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "What the assemblies share": "All three call for a shared mission in which Brothers and lay partners are co-responsible equals with real voice, not helpers to the Brothers.",
+      "MA source theme": "T02 Equal Partnership, Accompaniment and Mentorship in the Shared Mission (all 10 reports)",
+      "MA extract (verbatim)": "“Go back to “Shared Mission”: an equal calling and shared responsibility, whatever the number of Brothers.” (T02, Group 01, Q1)",
+      "JA source theme": "T03 Equal partnership and collaborative participation. Transversal theme #2, 51 votes, from all 3 Super Maps",
+      "JA extract (verbatim)": "“Equal partnership, empowerment of lay partners, collaborative leadership, governance, communication, cross-sector cooperation” (SM1-T03-E001, Super Map 1, D4)",
+      "BA source theme": "T7 sub-theme 7.1 Lay partners as co-responsible, and mutual accompaniment",
+      "BA extract (verbatim)": "“We abuse lay people… The real work is done by the lay people.” (T7, G07)",
+      "Differences in emphasis": "MA and JA describe partnership as an aspiration and a structure (voice in decisions, networks, alumni). BA, speaking among Brothers, is self-critical about how lay partners are treated, and notes communities still want a Brother in charge."
+    },
+    {
+      "ID": "C03",
+      "Cross-assembly theme": "Families, young people and alumni as active mission partners",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "What the assemblies share": "Families, youth and alumni are seen as partners who contribute to formation and service, not only as beneficiaries or donors.",
+      "MA source theme": "T05 Partnering with Families, Youth and Alumni (reports 02–10)",
+      "MA extract (verbatim)": "“Schools and families both play a role in nurturing faith and passing on values across generations.” (T05, Group 08, Q3)",
+      "JA source theme": "Within T03 partnership: SM2-T04 alumni; SM3-T01 families; distinctive detail U08",
+      "JA extract (verbatim)": "“Need to engage alumni as mission partners in actual projects not just as donors” (SM2-T04-E004, Super Map 2, E15)",
+      "BA source theme": "T7 partnership; T8 collaborative spaces; T9 family/alumni vocation outreach",
+      "BA extract (verbatim)": "“create intentional spaces where students, colleagues, and alumni collaborate.” (selected report-summary extract, G10-Q3-E018, T8)",
+      "Differences in emphasis": "MA gives families a broad formation role; JA emphasizes alumni projects beyond donations. BA also names alumni collaboration and family/alumni outreach, with a stronger vocation focus."
+    },
+    {
+      "ID": "C04",
+      "Cross-assembly theme": "Lifelong, contextual and well-resourced formation",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "What the assemblies share": "All three seek continuing formation and accompaniment. MA/JA explicitly emphasize contextual provision and supported personnel; BA emphasizes supporting leaders and accompanying candidates.",
+      "MA source theme": "T01 Lifelong, Contextual and Accessible Lasallian Formation (all 10 reports)",
+      "MA extract (verbatim)": "“Make lay formation continuous. Begin with classroom teachers and provide induction for all new faculty and staff. Follow through with ongoing formation, mentorship, and accompaniment.” (T01, Group 08, Q1)",
+      "JA source theme": "T02 Lifelong, contextual and resourced formation (39 votes; SM1-T02, SM3-T02)",
+      "JA extract (verbatim)": "“Dedicated people to do the ongoing formation (?) * not just added job (?)” (SM2-T01-E009, Super Map 2, C4)",
+      "BA source theme": "T4 Forming and Accompanying Community Leaders; 9.3 formation quality of candidates",
+      "BA extract (verbatim)": "“Those who animate others need formation and accompaniment themselves.” (T4 definition, BA report)",
+      "Differences in emphasis": "MA and JA focus on formation of lay partners and staff. BA focuses on the formation of Brothers who lead and of vocation candidates, with attention to quality and perseverance."
+    },
+    {
+      "ID": "C05",
+      "Cross-assembly theme": "Leadership formation, succession and mentoring",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "What the assemblies share": "All three ask for leaders to be identified early, prepared deliberately and mentored, rather than appointed and left to cope.",
+      "MA source theme": "T04 Leadership, Stewardship and Humane Change for a Sustainable Mission; T02 mentorship",
+      "MA extract (verbatim)": "“It includes preparing future leaders, clarifying responsibilities and maintaining practices that continue through changes in personnel.” (T04 description, MA report)",
+      "JA source theme": "T04 Vocations, accompaniment and leadership continuity (42.5 votes); SM2-T05 succession pipelines",
+      "JA extract (verbatim)": "“Succession planning pipelines – to prepare the next generation of lay leaders.” (SM2-T05-E012, Super Map 2, G21)",
+      "BA source theme": "T4 Forming and Accompanying Community Leaders (18 of 18 groups)",
+      "BA extract (verbatim)": "“We also need to take care of our leaders.” (T4, G17)",
+      "Differences in emphasis": "MA and JA emphasize pipelines for lay principals and middle leaders. BA centres on the community director and on the loneliness and personal cost of leading."
+    },
+    {
+      "ID": "C06",
+      "Cross-assembly theme": "Stewardship and sustainable structures that outlast individuals",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "What the assemblies share": "Mission continuity depends on structures, finances and systems that do not rest on one person, with clear direction and follow-through.",
+      "MA source theme": "T04 Leadership, Stewardship and Humane Change for a Sustainable Mission (all 10 reports)",
+      "MA extract (verbatim)": "“Structures that will transcend individuals, people may come and go, but the structure, and the system remains” (T04, Group 02, Q1)",
+      "JA source theme": "T07 Sustainable governance, resources and implementation. Transversal theme #3, 49 votes",
+      "JA extract (verbatim)": "“Trust, Support and a Clearer Direction on where we are heading as a district. \n\nWhat is really our Goal?” (SM2-T05-E005, Super Map 2, F20)",
+      "BA source theme": "T6 institutional memory; T7 7.5 resources and sustainability",
+      "BA extract (verbatim)": "“There are real structural problems. We try to anticipate.” (selected report extract, G07-Q2-E010, T7)",
+      "Differences in emphasis": "MA and JA emphasize durable institutions and accountable systems. BA also discusses donation dependence, sustaining existing/new ministries, uneven resources and financial realities."
+    },
+    {
+      "ID": "C07",
+      "Cross-assembly theme": "Transparent, participatory decision-making, especially in times of change",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "What the assemblies share": "People affected by decisions, including restructuring and assignments, should be consulted genuinely and told the reasons.",
+      "MA source theme": "T02 (genuine voice in decisions); T04 humane approach to change",
+      "MA extract (verbatim)": "“This theme connects sound administration with transparency, care and a humane approach to change.” (T04 description, MA report)",
+      "JA source theme": "T07 governance; SM2-T05 stakeholder participation before restructuring",
+      "JA extract (verbatim)": "“IMPROVE PROCESS & COMMUNICATE & DIALOGUE ON THE ONGOING RE-ORGANISATIONS ON THE SECTOR STRUCTURES TO INCLUDE RELEVANT STAKEHOLDERS BEFORE IMPLEMENTING CHANGES” (SM2-T05-E002, Super Map 2, C20)",
+      "BA source theme": "T5 Pastoral Leadership through Shared Discernment and Courageous Action (17 of 18 groups)",
+      "BA extract (verbatim)": "“When only one person decides, it does not give hope. It only gives direction.” (T5, G08)",
+      "Differences in emphasis": "MA and JA speak of institutional change and stakeholders. BA speaks of the community: consultation, subsidiarity and courage to act."
+    },
+    {
+      "ID": "C08",
+      "Cross-assembly theme": "A rooted, inclusive Lasallian Catholic identity in a multi-faith setting",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "What the assemblies share": "Catholic and Lasallian identity is to be deepened while people of other faiths belong fully and are not pressured.",
+      "MA source theme": "T10 A Rooted and Inclusive Lasallian Catholic Identity (all 10 reports)",
+      "MA extract (verbatim)": "“We can be totally Lasallian and faith-based, and no one is left out because they are not Catholic.” (T10, Group 01, Q3)",
+      "JA source theme": "T01 Rooted, inclusive Lasallian identity and faith (38 votes)",
+      "JA extract (verbatim)": "“Keeping the Lasallian identity among the multicultural people.” (SM2-T01-E006, Super Map 2, G3)",
+      "BA source theme": "T7 sub-theme 7.4 Witness across religions and restrictions; T2.2 religious identity",
+      "BA extract (verbatim)": "“I am a good Muslim, it’s because of the Brothers.” (T7, G03)",
+      "Differences in emphasis": "MA and JA speak of institutional identity among staff and students. BA adds the Brothers' own consecrated identity (T2, T8)."
+    },
+    {
+      "ID": "C09",
+      "Cross-assembly theme": "Wellbeing, workload and the real limits of people",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "What the assemblies share": "Mission depends on people who are not overloaded; wellbeing, balance and support are conditions for staying engaged.",
+      "MA source theme": "T02 (staff wellbeing and workload); T03 personal limits",
+      "MA extract (verbatim)": "“These relationships should also attend to staff wellbeing, workload and the support people need to remain engaged.” (T02 description, MA report)",
+      "JA source theme": "T05 Humane quality of life and community (34 votes, all from Super Map 3)",
+      "JA extract (verbatim)": "“3. Interacting with other good practices in life-work balance” (SM3-T03-E001, Super Map 3, D3)",
+      "BA source theme": "T3 Accompanying Brothers (18 of 18 groups); 3.3 workload",
+      "BA extract (verbatim)": "“Brothers cannot wear so many crowns. There are other Brothers around.” (T3, G08)",
+      "Differences in emphasis": "MA is about lay staff. JA covers both partners (turnover) and Brothers. BA is about the Brothers themselves: overload, loneliness, illness and ageing."
+    },
+    {
+      "ID": "C10",
+      "Cross-assembly theme": "Vocation through encounter and the visible presence of Brothers",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "What the assemblies share": "Vocations grow from personal encounter with Brothers who are present among students and staff, not behind office doors.",
+      "MA source theme": "T11 Intentional Sharing of Lived Lasallian Stories and Encounters",
+      "MA extract (verbatim)": "“The Brothers' approachable presence and example offer opportunities for personal connection, accompaniment and vocational discernment.” (T11 description, MA report)",
+      "JA source theme": "T04 Vocations, accompaniment and leadership continuity (SM2-T03, SM3-T05)",
+      "JA extract (verbatim)": "“Brothers to be present in the classroom & diff parts of school to interact w/ everyone, not in the office” (SM2-T03-E003, Super Map 2, D11)",
+      "BA source theme": "T8 Visible, Joyful and Authentic Presence; T9 Shared responsibility of building a culture of vocation (both 18 of 18 groups)",
+      "BA extract (verbatim)": "“Vocation always starts with an encounter.” (T8, Group 03, Q3)",
+      "Differences in emphasis": "BA gives presence and vocation ministry two themes. JA adds sector vocation planning; MA places encounter within lived stories. Excerpt counts do not establish relative importance across assemblies."
+    },
+    {
+      "ID": "C11",
+      "Cross-assembly theme": "Intentional sharing of lived Lasallian stories",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "What the assemblies share": "Stories of how the mission is lived should be gathered, told and shared across countries and sectors.",
+      "MA source theme": "T11 Intentional Sharing of Lived Lasallian Stories and Encounters (reports 04, 05, 07, 08, 09, 10)",
+      "MA extract (verbatim)": "“Gather stories and practices from across the district, including communities such as East Malaysia whose contributions participants felt deserved greater recognition.” (T11, Group 08, Q1)",
+      "JA source theme": "SM2-T01 and SM2-T03; SM3-T05 celebration",
+      "JA extract (verbatim)": "“Stories-telling - Listening towards intentional sharing of lived Lasallian Stories.” (SM2-T01-E001, Super Map 2, B3)",
+      "BA source theme": "T6 6.4 Information and institutional memory; BA027",
+      "BA extract (verbatim)": "“A dedicated team could help share stories about community life, ministry, and mission.” (report-summary extract, G18-Q2-E025, T6)",
+      "Differences in emphasis": "MA stresses under-heard communities; JA specifies online/print/video production; BA proposes vocation videos, classroom sharing and a dedicated story-sharing team."
+    },
+    {
+      "ID": "C12",
+      "Cross-assembly theme": "One District: solidarity and collaboration across sectors",
+      "Assemblies": "JA, BA",
+      "No. of assemblies": "2",
+      "What the assemblies share": "Sectors should think and act as one District, sharing people and projects across borders.",
+      "MA source theme": "Partial: T11 (learning across schools and communities)",
+      "MA extract (verbatim)": "",
+      "JA source theme": "SM3-T01 networking; SM2-T05 District-level projects; SM3-T05 celebration",
+      "JA extract (verbatim)": "“2. networking and collaboration from Sector to District level.” (SM3-T01-E001, Super Map 3, B3)",
+      "BA source theme": "T6 Thinking District in Intercultural Ministry (18 of 18 groups)",
+      "BA extract (verbatim)": "“We have to think District” (T6, Group 06, Q2)",
+      "Differences in emphasis": "JA frames this as networks and shared projects. BA frames it through Brothers' international assignments (see U-BA04 and X07)."
+    },
+    {
+      "ID": "C13",
+      "Cross-assembly theme": "Care for our common home",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "What the assemblies share": "Ecological responsibility and careful use of resources belong to the mission.",
+      "MA source theme": "T08 Ecological Care and Justice for Our Common Home (reports 02–09)",
+      "MA extract (verbatim)": "“environment is not only about planting trees but conserving our resources” (T08, Group 06, Q2)",
+      "JA source theme": "Within SM1-T05 (allocated to T07); climate in SM2-T02-E005",
+      "JA extract (verbatim)": "“Financial viability, mission accessibility, resources, technology and AI, ecological responsibility, sustainable institutional structures” (SM1-T05-E001, Super Map 1, D6)",
+      "BA source theme": "T7 sub-theme 7.5 Ecology, social responsibility and resources",
+      "BA extract (verbatim)": "“...care for creation and responsible use of resources.” (T7 definition, BA report)",
+      "Differences in emphasis": "A full theme only in MA, which also adds ecological justice. In JA and BA it is one element inside a wider theme."
+    },
+    {
+      "ID": "C14",
+      "Cross-assembly theme": "Ethical use of technology and AI, and fair digital access",
+      "Assemblies": "MA, JA",
+      "No. of assemblies": "2",
+      "What the assemblies share": "Technology and AI should be used with judgment, and differences in access should not leave the poor further behind.",
+      "MA source theme": "T09 Ethical Use and Equitable Access in a Digital World",
+      "MA extract (verbatim)": "“Technology: the issue is how it is used, not technology itself. One school lets teachers model responsible AI use while another is still debating iPads.” (T09, Group 01, Q2)",
+      "JA source theme": "SM3-T04 ethical AI (U03); SM2-T05 technology and the peripheries",
+      "JA extract (verbatim)": "“IS ADVANCEMENT IN TECHNOLOGY CONNECTING WITH THE LACK OF RESOURCES OF THOSE IN THE PERIPHERIES?” (SM2-T05-E004, Super Map 2, E20)",
+      "BA source theme": "Partial, different angle: digital habits in community life (T1, code BA012)",
+      "BA extract (verbatim)": "“Individualism and busyness are the main threats, and digital habits are something to manage together.” (T1 definition, BA report)",
+      "Differences in emphasis": "MA and JA look at schools and learners. BA looks at how devices affect fraternal life."
+    }
+  ],
+  "unique": [
+    {
+      "ID": "U-MA01",
+      "Unique theme": "Embedding mission in everyday work and careers",
+      "Assembly": "4th Mission Assembly (MA)",
+      "Source theme / ID": "MA T03 Embedding Mission in Work (reports 05, 06, 07)",
+      "What it says": "Lasallian values should shape professional ambitions and daily choices, with honest awareness of personal limits.",
+      "Verbatim extract": "“For example, one can be encouraged to build a career and to care for the poor at the same time.” (T03, Group 06, Q3)",
+      "Partial echo elsewhere": "JA also names embedding formation in daily life (SM3-T02-E002), embedding mission in action (SM3-T02-E003), and career/vocational mission (SM3-T03-E002). MA offers fuller standalone treatment."
+    },
+    {
+      "ID": "U-MA02",
+      "Unique theme": "Reflective, sustained service-learning rooted in encounter",
+      "Assembly": "4th Mission Assembly (MA)",
+      "Source theme / ID": "MA T07 Reflective and Sustained Service Rooted in Encounter (all 10 reports)",
+      "What it says": "Service should build lasting relationships and guided reflection, not just compulsory hours.",
+      "Verbatim extract": "“Approach mission service with humility, recognizing that Lasallians also learn from the communities they serve.” (T07, Group 04, Q2)",
+      "Partial echo elsewhere": "BA 7.3 mentions immersion; SM1-T04 lists “mutual learning”."
+    },
+    {
+      "ID": "U-MA03",
+      "Unique theme": "Humane approach to school change and closure",
+      "Assembly": "4th Mission Assembly (MA)",
+      "Source theme / ID": "MA T04 (part)",
+      "What it says": "Changes to or closure of schools and ministries must weigh effects on students, staff and communities.",
+      "Verbatim extract": "“Changes to schools or ministries require careful consideration of students, staff and communities, especially where services are vulnerable or closure is being considered.” (T04 description, MA report)",
+      "Partial echo elsewhere": "JA asks for stakeholder dialogue before restructuring (SM2-T05-E002, E014)."
+    },
+    {
+      "ID": "U-JA01",
+      "Unique theme": "Poverty of both body and spirit",
+      "Assembly": "Joint Assembly (JA)",
+      "Source theme / ID": "SM3-T03 / U01",
+      "What it says": "An explicit call to embrace material and spiritual poverty, distinct from general service to the poor.",
+      "Verbatim extract": "“1. Embracing poverty for both body and spirit” (SM3-T03-E001, Super Map 3, D3)",
+      "Partial echo elsewhere": "None."
+    },
+    {
+      "ID": "U-JA02",
+      "Unique theme": "Academic excellence through assessment and common standards",
+      "Assembly": "Joint Assembly (JA)",
+      "Source theme / ID": "SM3-T04 / U02",
+      "What it says": "Makes educational quality operational through assessment and shared standards.",
+      "Verbatim extract": "“4. How do we ensure academic excellence? - Assessment - common standards?” (SM3-T04-E002, Super Map 3, E4)",
+      "Partial echo elsewhere": "None as a goal; MA T03 and BA T7 mention academic pressure as a risk (see X01)."
+    },
+    {
+      "ID": "U-JA03",
+      "Unique theme": "Online, print and video capacity for Lasallian stories",
+      "Assembly": "Joint Assembly (JA)",
+      "Source theme / ID": "SM2-T01 / U05",
+      "What it says": "Specific capacity to produce online, print and video stories of the mission.",
+      "Verbatim extract": "“for # 11 a strengthened and supported / dedicated communications team to produce materials online, print, videos, to share our Lasallian stories” (SM2-T01-E004, Super Map 2, E3)",
+      "Partial echo elsewhere": "BA also proposes a dedicated team (G18-Q2-E025) and vocation videos/classroom use (G07-Q3-E030). MA T11 calls for stories to be shared. JA's named online/print/video combination is distinctive."
+    },
+    {
+      "ID": "U-JA04",
+      "Unique theme": "An education think tank",
+      "Assembly": "Joint Assembly (JA)",
+      "Source theme / ID": "SM2-T02 / U06",
+      "What it says": "A body to help schools respond to world problems such as AI, climate, and justice and peace.",
+      "Verbatim extract": "“Can we create an education think tank to help our education in school become more responsive to world problems (AI, climate, justice + peace, etc.)” (SM2-T02-E005, Super Map 2, F7)",
+      "Partial echo elsewhere": "None."
+    },
+    {
+      "ID": "U-JA05",
+      "Unique theme": "Justice and peace as a structured thrust",
+      "Assembly": "Joint Assembly (JA)",
+      "Source theme / ID": "SM2-T02",
+      "What it says": "Justice and peace needs its own structure and focus within education.",
+      "Verbatim extract": "“NEED STRUCTURE FOCUS ON J&P AS A THRUST” (SM2-T02-E010, Super Map 2, D8)",
+      "Partial echo elsewhere": "MA T08 speaks of ecological justice only."
+    },
+    {
+      "ID": "U-JA06",
+      "Unique theme": "Reporting against previous Chapter commitments",
+      "Assembly": "Joint Assembly (JA)",
+      "Source theme / ID": "SM2-T05 / U09",
+      "What it says": "Accountability should be measured against what the last Chapter committed to.",
+      "Verbatim extract": "“Reports need to have a reference. Create a reporting or performance evaluation system based on the previous Chapter's commitments.” (SM2-T05-E001, Super Map 2, B20)",
+      "Partial echo elsewhere": "None."
+    },
+    {
+      "ID": "U-JA07",
+      "Unique theme": "Financial self-sufficiency of each sector",
+      "Assembly": "Joint Assembly (JA)",
+      "Source theme / ID": "SM2-T05 / U10",
+      "What it says": "Each sector should be able to sustain itself.",
+      "Verbatim extract": "“Mission need to help each sector can live by themselves.” (SM2-T05-E007, Super Map 2, B21)",
+      "Partial echo elsewhere": "MA T04 speaks of financial stewardship in general."
+    },
+    {
+      "ID": "U-JA08",
+      "Unique theme": "Retaining lay partners",
+      "Assembly": "Joint Assembly (JA)",
+      "Source theme / ID": "SM2-T05",
+      "What it says": "Fast turnover of partners is named as a problem to solve.",
+      "Verbatim extract": "“How do we address the fast \"turnover\" of our partners? How do we make them stay?” (SM2-T05-E009, Super Map 2, D21)",
+      "Partial echo elsewhere": "BA explicitly discusses retention through support, respect, belonging and salaries/opportunities (G18-Q2-E007, T7). MA T02 addresses remaining engaged."
+    },
+    {
+      "ID": "U-JA09",
+      "Unique theme": "Including retired Brothers in ministry",
+      "Assembly": "Joint Assembly (JA)",
+      "Source theme / ID": "SM3-T05 / U04",
+      "What it says": "All Brothers, including retired Brothers, should have a place in the ministries.",
+      "Verbatim extract": "“3. How do we invlove [sic] all Brtohers [sic] (including those that are retired) in the ministries?” (SM3-T05-E002, Super Map 3, F4)",
+      "Partial echo elsewhere": "BA explicitly names retired Brothers' ministry of presence (G16-Q3-E017, T2), vocational witness (G03-Q3-E001, T8), and support for leaders (G03-Q2-E004, T3). JA asks how to include all Brothers."
+    },
+    {
+      "ID": "U-JA10",
+      "Unique theme": "New evangelization and catechesis",
+      "Assembly": "Joint Assembly (JA)",
+      "Source theme / ID": "SM2-T01 (flagged in this synthesis, not in JA's own unique list)",
+      "What it says": "A participant noted catechesis was missing, though the Rule names it the principal ministry.",
+      "Verbatim extract": "“No mention of work on the new evangelization and catechesis. This is the principal ministry according to the Rule.” (SM2-T01-E003, Super Map 2, D3)",
+      "Partial echo elsewhere": "BA names Brothers as primary catechists (G18-Q2-E027, T2), teaching catechism (G04-Q2-E019, T5; G16-Q3-E040, T8) and parish outreach (G18-Q3-E026, T9). JA's explicit Rule/new-evangelization appeal is distinctive."
+    },
+    {
+      "ID": "U-BA01",
+      "Unique theme": "Community and fraternity as the Brothers' first mission and witness",
+      "Assembly": "5th Brothers' Assembly (BA)",
+      "Source theme / ID": "BA T1 (17 of 18 groups; 285 excerpts, the largest)",
+      "What it says": "If Brothers cannot live as brothers, they cannot credibly ask others to live as a community. Community has to be built on purpose.",
+      "Verbatim extract": "“Our community is not just a “glorified boarding house” but an intentional community of Brothers.” (T1, Group 01, Q1)",
+      "Partial echo elsewhere": "JA SM3-T05 asks how to strengthen “community life of the Brothers”; JA T05 includes “supportive Brothers' community life”."
+    },
+    {
+      "ID": "U-BA02",
+      "Unique theme": "Interiority and prayer as the source of hope and fidelity",
+      "Assembly": "5th Brothers' Assembly (BA)",
+      "Source theme / ID": "BA T2 (18 of 18 groups)",
+      "What it says": "Personal and shared prayer, the Rule and the Founder keep Brothers faithful and hopeful, including amid hardship (Myanmar, ageing, decline).",
+      "Verbatim extract": "“If we do not pray, we are a dead brother.” (T2, G16)",
+      "Partial echo elsewhere": "JA SM1-T01 lists “spirituality” as one element of identity."
+    },
+    {
+      "ID": "U-BA03",
+      "Unique theme": "The community director as the hinge of community life",
+      "Assembly": "5th Brothers' Assembly (BA)",
+      "Source theme / ID": "BA T4 sub-theme 4.1",
+      "What it says": "The director holds community life together, and the role is lonely and taxing.",
+      "Verbatim extract": "“The director is the hinge.” (T4, G11)",
+      "Partial echo elsewhere": "None."
+    },
+    {
+      "ID": "U-BA04",
+      "Unique theme": "Discerned, well-prepared intercultural assignments",
+      "Assembly": "5th Brothers' Assembly (BA)",
+      "Source theme / ID": "BA T6 sub-themes 6.2–6.4",
+      "What it says": "International assignments should fit gifts, come with consultation and reasons, language and cultural preparation, a ready receiving community and enough time to take root.",
+      "Verbatim extract": "Young Brothers’ assignments are “too short, more like an orientation.” (T6, G08)",
+      "Partial echo elsewhere": "JA SM2-T03-E004 notes sending Brothers out of home sectors."
+    },
+    {
+      "ID": "U-BA05",
+      "Unique theme": "A recognizable, explainable Brother identity",
+      "Assembly": "5th Brothers' Assembly (BA)",
+      "Source theme / ID": "BA T8 sub-theme 8.3",
+      "What it says": "Being recognizable through the habit and public vows, and able to explain what a Brother is.",
+      "Verbatim extract": "“...being recognizable (the habit, public vows) and able to explain what a Brother is...” (T8 definition, BA report)",
+      "Partial echo elsewhere": "JA asks 'What is a brother?' (SM2-T03-E005, F11). BA's habit/public-vows details remain distinctive."
+    },
+    {
+      "ID": "U-BA06",
+      "Unique theme": "Welcoming communities with safeguarding boundaries",
+      "Assembly": "5th Brothers' Assembly (BA)",
+      "Source theme / ID": "BA T8 sub-theme 8.4",
+      "What it says": "Opening Brothers' communities to young people and visitors with hospitality and sensible safeguarding.",
+      "Verbatim extract": "“...and opening their communities with hospitality and sensible safeguarding.” (T8 definition, BA report)",
+      "Partial echo elsewhere": "None."
+    },
+    {
+      "ID": "U-BA07",
+      "Unique theme": "Accompanying Brothers across generations and life stages",
+      "Assembly": "5th Brothers' Assembly (BA)",
+      "Source theme / ID": "BA T3 sub-themes 3.1–3.2",
+      "What it says": "Bridges between senior, middle-aged and young Brothers; care in illness, crisis, ageing and loneliness; self-care and mental health.",
+      "Verbatim extract": "“Loneliness is invisible but a reality.” (T3, G06)",
+      "Partial echo elsewhere": "JA U04 on retired Brothers; JA T05 on Brothers' wellbeing."
+    }
+  ],
+  "tensions": [
+    {
+      "ID": "X01",
+      "Tension point": "Excellence and results vs. inclusion and care",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "Pole A": "Academic results, standards, rankings and innovation",
+      "Pole B": "Access, care and inclusion of the learners most easily left out",
+      "MA: how it shows up (verbatim)": "“...including when academic results, career expectations or institutional pressures dominate attention.” (T03 description, MA report)",
+      "JA: how it shows up (verbatim)": "“4. How do we ensure academic excellence? - Assessment - common standards? ... 5. How do we ensure inclusivity in our ministries?” (SM3-T04-E002, Super Map 3, E4). JA Tension 1: Educational excellence and innovation.",
+      "BA: how it shows up (verbatim)": "“Academic and institutional expectations can overshadow care for struggling learners.” (T7 tension, BA report)",
+      "How the sources frame it": "JA DT01 proposes an analytical tension, not established participant disagreement or approval. BA records differing emphases in its Themes tab; MA holds related concerns together. The extracts support discernment, not a causal finding or a finding of conflict.",
+      "Question for discernment (proposed)": "How will we judge our schools by both learning outcomes and the difference they make for the young people most easily excluded?"
+    },
+    {
+      "ID": "X02",
+      "Tension point": "Generous mission commitment vs. the limits of people, time and money",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "Pole A": "Doing and giving more: commitment to the poor, simplicity, availability",
+      "Pole B": "Wellbeing, rest, community life, balance and financial viability",
+      "MA: how it shows up (verbatim)": "“Recognizing bias, fatigue and imperfect judgment can help people renew their commitment and relate to others with compassion.” (T03 description, MA report)",
+      "JA: how it shows up (verbatim)": "The same Super Map cell holds both: “1. Embracing poverty for both body and spirit ... 3. Interacting with other good practices in life-work balance” (SM3-T03-E001, Super Map 3, D3). JA Tension 2.",
+      "BA: how it shows up (verbatim)": "“Institutional needs can multiply assignments while community, prayer and rest suffer.” (T3 tension, BA report). Also: overloaded Brothers “do not say no. It seems they like it,” (G08)",
+      "How the sources frame it": "JA DT02 proposes an analytical tension, not established participant disagreement or approval. BA records differing emphases in its Themes tab; MA holds related concerns together. The extracts support discernment, not a causal finding or a finding of conflict.",
+      "Question for discernment (proposed)": "How can we deepen our commitment to the poor while protecting the people, communities and resources that make it possible?"
+    },
+    {
+      "ID": "X03",
+      "Tension point": "Shared discernment vs. decisive, accountable action",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "Pole A": "Broad consultation, participation and shared ownership",
+      "Pole B": "Clear direction, named responsibility, timely decisions and follow-through",
+      "MA: how it shows up (verbatim)": "“Partnership includes trust, shared responsibility and a genuine voice in decisions...” (T02 description) alongside “clarifying responsibilities” (T04 description), MA report",
+      "JA: how it shows up (verbatim)": "“PASTORAL vs. ADMINISTRATIVE\nBalance in the approach of the leadership in navigating the District.” (SM2-T05-E011, Super Map 2, F21). JA Tension 3.",
+      "BA: how it shows up (verbatim)": "“The community suspects there is already a decision but pretends to ask or consult.” (G07) and “Can a decisive leader also be a pastoral leader?” (G02), T5",
+      "How the sources frame it": "JA DT03 proposes an analytical tension, not established participant disagreement or approval. BA records differing emphases in its Themes tab; MA holds related concerns together. The extracts support discernment, not a causal finding or a finding of conflict.",
+      "Question for discernment (proposed)": "Which decisions should be shared, and how will leaders show that consultation shaped them while still acting in time?"
+    },
+    {
+      "ID": "X04",
+      "Tension point": "Lay co-responsibility vs. Brother-centred expectations",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "Pole A": "Lay partners as equal, co-responsible leaders",
+      "Pole B": "Expectations that a Brother is in charge; lay partners carrying the work without matching recognition",
+      "MA: how it shows up (verbatim)": "“Go back to “Shared Mission”: an equal calling and shared responsibility, whatever the number of Brothers.” (T02, Group 01, Q1)",
+      "JA: how it shows up (verbatim)": "“1. Unifying the independnece [sic] and independence and interdependence of Partners and Brothers in mission.” (SM3-T01-E001, Super Map 3, B3)",
+      "BA: how it shows up (verbatim)": "“We abuse lay people… The real work is done by the lay people.” (G07). Communities still want a Brother in charge, and lay leaders are “crucified” by scrutiny (G05). T7",
+      "How the sources frame it": "Explicit only in BA. MA and JA state the ideal of equal partnership; BA names the gap between the ideal and practice.",
+      "Question for discernment (proposed)": "What would change in roles, recognition and decision-making if lay partners were treated as truly co-responsible?"
+    },
+    {
+      "ID": "X05",
+      "Tension point": "Rooted Catholic identity vs. openness to other faiths",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "Pole A": "Strengthening Catholic faith, catechesis and Lasallian identity",
+      "Pole B": "Full belonging for staff and students of other faiths, without coercion",
+      "MA: how it shows up (verbatim)": "“This theme holds Catholic faith formation alongside respect for conscience, dialogue and participation offered without coercion.” (T10 description, MA report)",
+      "JA: how it shows up (verbatim)": "“Strengthening Catholic Identity” (SM2-T01-E008, B4) sits beside “Keeping the Lasallian identity among the multicultural people.” (SM2-T01-E006, G3) and “ROOTED LASALLIAN IDENTITY IN ASIA. ◦ 42% – Buddhist ...” (SM2-T01-E010, D4)",
+      "BA: how it shows up (verbatim)": "“I am a good Muslim, it’s because of the Brothers.” (G03). Sub-theme 7.4 Witness across religions and restrictions",
+      "How the sources frame it": "Implicit in all three. No assembly frames it as a conflict; each holds both goods together. Included because the balance is a live question in multi-faith sectors.",
+      "Question for discernment (proposed)": "How do we deepen Catholic identity in ways that make people of other faiths more at home, not less?"
+    },
+    {
+      "ID": "X06",
+      "Tension point": "Technology's promise vs. the digital divide and its human cost",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "Pole A": "Adopting technology and AI to improve education",
+      "Pole B": "Unequal access, and devices that erode relationships",
+      "MA: how it shows up (verbatim)": "“One school lets teachers model responsible AI use while another is still debating iPads.” (T09, Group 01, Q2)",
+      "JA: how it shows up (verbatim)": "“IS ADVANCEMENT IN TECHNOLOGY CONNECTING WITH THE LACK OF RESOURCES OF THOSE IN THE PERIPHERIES?” (SM2-T05-E004, Super Map 2, E20)",
+      "BA: how it shows up (verbatim)": "Gadgets may be “a way of coping because there is not much happening.” (G17, T1)",
+      "How the sources frame it": "MA and JA: access and ethics in schools. BA: devices in community life, where G17 asks whether they are a cause or a symptom.",
+      "Question for discernment (proposed)": "How will we judge each use of technology by who it includes and what it does to relationships?"
+    },
+    {
+      "ID": "X07",
+      "Tension point": "District needs vs. local realities and personal gifts",
+      "Assemblies": "JA, BA",
+      "No. of assemblies": "2",
+      "Pole A": "Sending people where the District needs them; acting as one District",
+      "Pole B": "Respect for each Brother's gifts, time to take root, and the needs of sending sectors",
+      "MA: how it shows up (verbatim)": "",
+      "JA: how it shows up (verbatim)": "“While sending brothers out of our Home SECTORS are very very helpful for the district as a whole but how can we be more intentional in our vocations promotions and accompaniment esp. for sectors producing vocations” (SM2-T03-E004, Super Map 2, E11)",
+      "BA: how it shows up (verbatim)": "Send Brothers “where they are needed and not where they want to go” (G06) vs. “where a Brother genuinely enjoys serving is where he belongs” (G09), T6",
+      "How the sources frame it": "Explicit in BA (T6). In JA it appears as a concern from sending sectors.",
+      "Question for discernment (proposed)": "How can assignments serve the whole District while respecting each Brother's gifts and the sectors that send him?"
+    },
+    {
+      "ID": "X08",
+      "Tension point": "Fidelity to tradition vs. creative renewal",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "Pole A": "Faithfulness to the Rule, the Founder and established practice",
+      "Pole B": "Renewal and adaptation to new realities and new peripheries",
+      "MA: how it shows up (verbatim)": "“...help brothers and partners connect the Lasallian heritage with the people and situations they encounter.” (T01 description, MA report)",
+      "JA: how it shows up (verbatim)": "“Going back to our roots. Our CHARISM in the EDUCATIONAL MINISTRY in relation to the new and emerging and upcoming periphery project / initiative.” (SM2-T01-E014, Super Map 2, H4)",
+      "BA: how it shows up (verbatim)": "G17 warns “nostalgia is also dangerous”; T2 tension: “Ministry can crowd out prayer, while fixed routines can become mechanical.” (BA report)",
+      "How the sources frame it": "Explicit only in BA, where G02 and G17 take different sides. MA and JA hold heritage and renewal together without naming a tension.",
+      "Question for discernment (proposed)": "What must stay unchanged in our way of life, and what can be renewed so it stays alive?"
+    },
+    {
+      "ID": "X09",
+      "Tension point": "Vocation numbers vs. patient discernment",
+      "Assemblies": "JA, BA",
+      "No. of assemblies": "2",
+      "Pole A": "Responding to declining numbers; increasing vocations",
+      "Pole B": "Patient accompaniment, freedom, and quality and perseverance of formation",
+      "MA: how it shows up (verbatim)": "",
+      "JA: how it shows up (verbatim)": "“...increasing the numbers of the Brothers, and authentic Lasallian witness while fostering vocations...” (SM3-T05-E001, Super Map 3, F3)",
+      "BA: how it shows up (verbatim)": "“Concern about declining numbers can press for quick results.” (T9 tension, BA report). Young people “should not be rushed” (G11)",
+      "How the sources frame it": "Explicit in BA (T9), with coordinators pressured by numbers (G17). JA names numbers and authenticity together without setting them against each other.",
+      "Question for discernment (proposed)": "How can we invite more young people without pressing for quick results?"
+    },
+    {
+      "ID": "X10",
+      "Tension point": "Leadership succession vs. the personal cost of leading",
+      "Assemblies": "MA, JA, BA",
+      "No. of assemblies": "3",
+      "Pole A": "Preparing and placing the next generation of leaders",
+      "Pole B": "Leaders' loneliness and burden; Brothers who decline leadership",
+      "MA: how it shows up (verbatim)": "“Structures that will transcend individuals, people may come and go, but the structure, and the system remains” (T04, Group 02, Q1)",
+      "JA: how it shows up (verbatim)": "“How do we prepare and support the Brothers in taking on leadership roles?” (SM2-T03-E006, Super Map 2, G11)",
+      "BA: how it shows up (verbatim)": "“You cannot force Brothers to be leaders” (G08); “There is loneliness in the role.” (G13), T4",
+      "How the sources frame it": "Explicit only in BA, which also notes leaders staying too long (G02, G08). MA and JA see succession as a structural task.",
+      "Question for discernment (proposed)": "What support would make leadership a role Brothers and partners can accept and sustain?"
+    },
+    {
+      "ID": "X11",
+      "Tension point": "Common rhythms vs. individuality and solitude",
+      "Assemblies": "BA",
+      "No. of assemblies": "1",
+      "Pole A": "Protected shared rhythms of prayer, meals and recreation",
+      "Pole B": "Each Brother's individuality, personal space and need for solitude",
+      "MA: how it shows up (verbatim)": "",
+      "JA: how it shows up (verbatim)": "",
+      "BA: how it shows up (verbatim)": "“...fraternity must respect each Brother’s individuality, personal space and need for solitude.” (T1 tension, BA report)",
+      "How the sources frame it": "BA only. G11 and G15 ask that introversion be respected.",
+      "Question for discernment (proposed)": "What shared rhythms does our community need, and how much room do they leave for each Brother?"
+    },
+    {
+      "ID": "X12",
+      "Tension point": "Joyful witness vs. honesty about imperfection; hospitality vs. privacy",
+      "Assemblies": "BA",
+      "No. of assemblies": "1",
+      "Pole A": "Attractive, joyful witness; open, welcoming communities",
+      "Pole B": "Honesty about conflict; privacy and safeguarding boundaries",
+      "MA: how it shows up (verbatim)": "",
+      "JA: how it shows up (verbatim)": "",
+      "BA: how it shows up (verbatim)": "“Joyful witness must remain honest about conflict and imperfection. Welcoming young people also requires clear boundaries that protect privacy and safeguarding.” (T8 tension, BA report)",
+      "How the sources frame it": "BA only. Groups differ on how much of community conflict to show young people (G02).",
+      "Question for discernment (proposed)": "How can we present the Brothers' life honestly and welcome others while protecting privacy and safety?"
+    },
+    {
+      "ID": "X13",
+      "Tension point": "Meaningful service vs. compliance with hours and reports",
+      "Assemblies": "MA",
+      "No. of assemblies": "1",
+      "Pole A": "Sustained relationships, encounter and reflection",
+      "Pole B": "Compulsory hours, reports and short-term activities",
+      "MA: how it shows up (verbatim)": "“...helps service retain its purpose when compulsory hours, reports or short-term activities become the main focus.” (T07 description, MA report)",
+      "JA: how it shows up (verbatim)": "",
+      "BA: how it shows up (verbatim)": "",
+      "How the sources frame it": "MA only.",
+      "Question for discernment (proposed)": "How can service programmes be judged by the relationships and learning they build, not by hours completed?"
+    }
+  ],
+  "crosswalk": [
+    {
+      "Assembly": "4th Mission Assembly (MA)",
+      "Original theme": "T01 Lifelong, Contextual and Accessible Lasallian Formation",
+      "Source scale (as reported)": "Reports 01–10",
+      "Common themes": "C04",
+      "Unique themes": "",
+      "Tension points": "X08"
+    },
+    {
+      "Assembly": "4th Mission Assembly (MA)",
+      "Original theme": "T02 Equal Partnership, Accompaniment and Mentorship in the Shared Mission",
+      "Source scale (as reported)": "Reports 01–10",
+      "Common themes": "C02, C05, C07, C09",
+      "Unique themes": "",
+      "Tension points": "X03, X04"
+    },
+    {
+      "Assembly": "4th Mission Assembly (MA)",
+      "Original theme": "T03 Embedding Mission in Work",
+      "Source scale (as reported)": "Reports 05, 06, 07",
+      "Common themes": "C09",
+      "Unique themes": "U-MA01",
+      "Tension points": "X01, X02"
+    },
+    {
+      "Assembly": "4th Mission Assembly (MA)",
+      "Original theme": "T04 Leadership, Stewardship and Humane Change for a Sustainable Mission",
+      "Source scale (as reported)": "Reports 01–10",
+      "Common themes": "C05, C06, C07",
+      "Unique themes": "U-MA03",
+      "Tension points": "X03, X10"
+    },
+    {
+      "Assembly": "4th Mission Assembly (MA)",
+      "Original theme": "T05 Partnering with Families, Youth and Alumni",
+      "Source scale (as reported)": "Reports 02–10",
+      "Common themes": "C03",
+      "Unique themes": "",
+      "Tension points": ""
+    },
+    {
+      "Assembly": "4th Mission Assembly (MA)",
+      "Original theme": "T06 Recognizing and Responding to Peripheries Within and Beyond Our Schools",
+      "Source scale (as reported)": "Reports 01–10",
+      "Common themes": "C01",
+      "Unique themes": "",
+      "Tension points": ""
+    },
+    {
+      "Assembly": "4th Mission Assembly (MA)",
+      "Original theme": "T07 Reflective and Sustained Service Rooted in Encounter",
+      "Source scale (as reported)": "Reports 01–10",
+      "Common themes": "C01",
+      "Unique themes": "U-MA02",
+      "Tension points": "X13"
+    },
+    {
+      "Assembly": "4th Mission Assembly (MA)",
+      "Original theme": "T08 Ecological Care and Justice for Our Common Home",
+      "Source scale (as reported)": "Reports 02–09",
+      "Common themes": "C13",
+      "Unique themes": "",
+      "Tension points": ""
+    },
+    {
+      "Assembly": "4th Mission Assembly (MA)",
+      "Original theme": "T09 Ethical Use and Equitable Access in a Digital World",
+      "Source scale (as reported)": "Reports 01, 02, 05, 08, 09, 10",
+      "Common themes": "C14",
+      "Unique themes": "",
+      "Tension points": "X06"
+    },
+    {
+      "Assembly": "4th Mission Assembly (MA)",
+      "Original theme": "T10 A Rooted and Inclusive Lasallian Catholic Identity",
+      "Source scale (as reported)": "Reports 01–10",
+      "Common themes": "C08",
+      "Unique themes": "",
+      "Tension points": "X05"
+    },
+    {
+      "Assembly": "4th Mission Assembly (MA)",
+      "Original theme": "T11 Intentional Sharing of Lived Lasallian Stories and Encounters",
+      "Source scale (as reported)": "Reports 04, 05, 07, 08, 09, 10",
+      "Common themes": "C10, C11; C12 partial echo only (not counted)",
+      "Unique themes": "",
+      "Tension points": ""
+    },
+    {
+      "Assembly": "Joint Assembly (JA)",
+      "Original theme": "T01 Rooted, inclusive Lasallian identity and faith",
+      "Source scale (as reported)": "38 votes (SM1 21, SM2 17)",
+      "Common themes": "C04 (secondary formation personnel), C08, C11 (stories)",
+      "Unique themes": "U-JA03, U-JA10",
+      "Tension points": "X05, X08"
+    },
+    {
+      "Assembly": "Joint Assembly (JA)",
+      "Original theme": "T02 Lifelong, contextual and resourced formation",
+      "Source scale (as reported)": "39 votes (SM1 27, SM3 12)",
+      "Common themes": "C04",
+      "Unique themes": "",
+      "Tension points": ""
+    },
+    {
+      "Assembly": "Joint Assembly (JA)",
+      "Original theme": "T03 Equal partnership and collaborative participation (Transversal #2)",
+      "Source scale (as reported)": "51 votes (SM1 16, SM2 15, SM3 20)",
+      "Common themes": "C02, C03, C12",
+      "Unique themes": "",
+      "Tension points": "X03, X04"
+    },
+    {
+      "Assembly": "Joint Assembly (JA)",
+      "Original theme": "T04 Vocations, accompaniment and leadership continuity",
+      "Source scale (as reported)": "42.5 votes (SM2 16, SM3 26.5)",
+      "Common themes": "C05, C10",
+      "Unique themes": "U-JA09",
+      "Tension points": "X07, X09, X10"
+    },
+    {
+      "Assembly": "Joint Assembly (JA)",
+      "Original theme": "T05 Humane quality of life and community",
+      "Source scale (as reported)": "34 votes (SM3 34)",
+      "Common themes": "C09",
+      "Unique themes": "U-JA01",
+      "Tension points": "X02"
+    },
+    {
+      "Assembly": "Joint Assembly (JA)",
+      "Original theme": "T06 Inclusive, quality education with the peripheries (Transversal #1)",
+      "Source scale (as reported)": "65 votes (SM1 15, SM2 21, SM3 29)",
+      "Common themes": "C01, C14; C13 secondary climate link",
+      "Unique themes": "U-JA02, U-JA04, U-JA05",
+      "Tension points": "X01, X06"
+    },
+    {
+      "Assembly": "Joint Assembly (JA)",
+      "Original theme": "T07 Sustainable governance, resources and implementation (Transversal #3)",
+      "Source scale (as reported)": "49 votes (SM1 25, SM2 24)",
+      "Common themes": "C05 (secondary succession), C06, C07, C13 (ecology), C14 (secondary access)",
+      "Unique themes": "U-JA06, U-JA07, U-JA08",
+      "Tension points": "X02, X03"
+    },
+    {
+      "Assembly": "5th Brothers' Assembly (BA)",
+      "Original theme": "T1 Community and Fraternity as Mission and Witness",
+      "Source scale (as reported)": "17 of 18 groups; 285 excerpts",
+      "Common themes": "C14 (partial)",
+      "Unique themes": "U-BA01",
+      "Tension points": "X06, X11"
+    },
+    {
+      "Assembly": "5th Brothers' Assembly (BA)",
+      "Original theme": "T2 Interiority as the Source of Hope and Fidelity",
+      "Source scale (as reported)": "18 of 18 groups; 135 excerpts",
+      "Common themes": "C08 (partial)",
+      "Unique themes": "U-BA02",
+      "Tension points": "X08"
+    },
+    {
+      "Assembly": "5th Brothers' Assembly (BA)",
+      "Original theme": "T3 Accompanying Brothers",
+      "Source scale (as reported)": "18 of 18 groups; 74 excerpts",
+      "Common themes": "C09",
+      "Unique themes": "U-BA07",
+      "Tension points": "X02"
+    },
+    {
+      "Assembly": "5th Brothers' Assembly (BA)",
+      "Original theme": "T4 Forming and Accompanying Community Leaders",
+      "Source scale (as reported)": "18 of 18 groups; 104 excerpts",
+      "Common themes": "C04, C05",
+      "Unique themes": "U-BA03",
+      "Tension points": "X10"
+    },
+    {
+      "Assembly": "5th Brothers' Assembly (BA)",
+      "Original theme": "T5 Pastoral Leadership through Shared Discernment and Courageous Action",
+      "Source scale (as reported)": "17 of 18 groups; 153 excerpts",
+      "Common themes": "C07",
+      "Unique themes": "",
+      "Tension points": "X03"
+    },
+    {
+      "Assembly": "5th Brothers' Assembly (BA)",
+      "Original theme": "T6 Thinking District in Intercultural Ministry",
+      "Source scale (as reported)": "18 of 18 groups; 122 excerpts",
+      "Common themes": "C06 (institutional memory), C11 (stories), C12",
+      "Unique themes": "U-BA04",
+      "Tension points": "X07"
+    },
+    {
+      "Assembly": "5th Brothers' Assembly (BA)",
+      "Original theme": "T7 Holistic and inclusive education as a shared mission",
+      "Source scale (as reported)": "16 of 18 groups; 104 excerpts",
+      "Common themes": "C01, C02, C03 (alumni), C06 (resources), C08, C13",
+      "Unique themes": "",
+      "Tension points": "X01, X04, X05"
+    },
+    {
+      "Assembly": "5th Brothers' Assembly (BA)",
+      "Original theme": "T8 Visible, Joyful and Authentic Presence",
+      "Source scale (as reported)": "18 of 18 groups; 193 excerpts",
+      "Common themes": "C03 (collaborative spaces), C10",
+      "Unique themes": "U-BA05, U-BA06",
+      "Tension points": "X12"
+    },
+    {
+      "Assembly": "5th Brothers' Assembly (BA)",
+      "Original theme": "T9 Shared responsibility of building a culture of vocation",
+      "Source scale (as reported)": "18 of 18 groups; 241 excerpts",
+      "Common themes": "C03 (family/alumni outreach), C04 (candidate formation), C10",
+      "Unique themes": "",
+      "Tension points": "X09"
+    }
+  ]
+}
